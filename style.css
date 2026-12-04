@@ -316,3 +316,9 @@ a.tag:hover { background: #c7dcf5; text-decoration: none; }
   .btn { font-size: 14px; padding: 12px 8px; }
   h1.name { font-size: 28px; }
 }
+
+/* countries counter */
+.ccount { margin-left: auto; background: #fff; color: var(--navy-dark); font-family: "Courier New", monospace; font-size: 15px; padding: 1px 8px; border: 2px solid var(--navy-dark); }
+.cbar { height: 10px; background: var(--cell); border: 1px solid #a9c3e6; margin: 0 0 12px; }
+.cbar span { display: block; height: 100%; background: linear-gradient(90deg, #ffd84a, #f0a500); }
+@media print { .ccount { font-size: 10px; padding: 0 5px; border-width: 1px; } .cbar { height: 6px; margin-bottom: 6px; -webkit-print-color-adjust: exact; print-color-adjust: exact; } }

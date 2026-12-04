@@ -216,8 +216,9 @@
 
   <!-- Countries -->
   <section class="box">
-    <h2>✈️ <span class="t" lang="ms">Negara Pernah Dilawati</span><span class="t" lang="en">Countries Visited</span></h2>
+    <h2>✈️ <span class="t" lang="ms">Negara Pernah Dilawati</span><span class="t" lang="en">Countries Visited</span> <span class="ccount"><span id="cvisited">4</span>/195</span></h2>
     <div class="body">
+      <div class="cbar" aria-hidden="true"><span id="cbarfill" style="width:2.05%"></span></div>
       <div class="countries">
         <span class="country home">📌 🇲🇾 Malaysia <span class="t" lang="ms">(Rumah)</span><span class="t" lang="en">(Home)</span></span>
         <span class="country">🇹🇭 Thailand</span>
@@ -254,6 +255,11 @@
 
 <script>
   document.getElementById('yr').textContent = new Date().getFullYear();
+  (function () { // countries visited counter, from the list below
+    var n = document.querySelectorAll('.countries .country').length;
+    document.getElementById('cvisited').textContent = n;
+    document.getElementById('cbarfill').style.width = Math.max(n / 195 * 100, 1) + '%';
+  })();
   (function () { // age from birth date 7 Aug 2001
     var n = new Date(), a = n.getFullYear() - 2001;
     if (n.getMonth() < 7 || (n.getMonth() === 7 && n.getDate() < 7)) a--;
