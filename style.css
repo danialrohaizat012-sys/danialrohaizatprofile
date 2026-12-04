@@ -235,3 +235,4 @@ body.lang-ms .t[lang="en"], body.lang-en .t[lang="ms"] { display: none; }
 @media (max-width: 640px) { .grades { grid-template-columns: repeat(2, 1fr); } }
 .featured.two { grid-template-columns: 1fr 1fr; }
 @media (max-width: 640px) { .featured.two { grid-template-columns: 1fr; } }
+a.tag:hover { background: #c7dcf5; text-decoration: none; }
