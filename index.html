@@ -5,9 +5,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Danial Rohaizat — Usahawan · Pengasas BinaLab</title>
   <meta name="description" content="Danial Rohaizat — usahawan dari Kelantan, pengasas BinaLab, rakan kongsi Meney Gaming dan mahasiswa Keusahawanan UMK.">
-  <meta property="og:title" content="Danial Rohaizat — Founder of BinaLab">
-  <meta property="og:description" content="Entrepreneur from Kelantan · Founder of BinaLab · Entrepreneurship undergraduate at UMK">
-  <meta property="og:image" content="assets/danial-square.jpg">
+  <meta property="og:title" content="Danial Rohaizat — Founder of Meney Gaming &amp; BinaLab">
+  <meta property="og:description" content="Entrepreneur from Kelantan helping SMEs go digital · Entrepreneurship undergraduate at UMK">
+  <meta property="og:type" content="profile">
+  <meta property="og:url" content="https://danialrohaizatprofile.vercel.app/">
+  <meta property="og:image" content="https://danialrohaizatprofile.vercel.app/assets/danial-square.jpg">
+  <meta property="og:image:width" content="600">
+  <meta property="og:image:height" content="600">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Danial Rohaizat — Founder of Meney Gaming &amp; BinaLab">
+  <meta name="twitter:image" content="https://danialrohaizatprofile.vercel.app/assets/danial-square.jpg">
   <link rel="icon" href="assets/danial-square.jpg">
   <link rel="stylesheet" href="style.css">
 </head>
@@ -39,7 +46,7 @@
     <img src="assets/danial-square.jpg" alt="Danial Rohaizat">
     <div class="facts">
       <p><span class="tagline">Generalist • Connector • Explorer</span></p>
-      <p><span class="t" lang="ms">25 tahun</span><span class="t" lang="en">25 years old</span><br>Kota Bharu, Kelantan<br>Malaysia</p>
+      <p><span class="t" lang="ms"><span class="age">25</span> tahun</span><span class="t" lang="en"><span class="age">25</span> years old</span><br>Kota Bharu, Kelantan<br>Malaysia</p>
     </div>
   </section>
 
@@ -111,8 +118,8 @@
         </div>
         <div class="project">
           <h3>🧪 BinaLab</h3>
-          <p class="t" lang="ms">Pengasas. Laman web &amp; sistem digital untuk PKS.</p>
-          <p class="t" lang="en">Founder. Websites &amp; digital systems for SMEs.</p>
+          <p class="t" lang="ms">Pengasas. Membantu PKS beralih ke digital.</p>
+          <p class="t" lang="en">Founder. Helping SMEs go digital.</p>
           <a class="go" href="https://binalab.my" target="_blank" rel="noopener">binalab.my →</a>
         </div>
       </div>
@@ -223,9 +230,9 @@
       <div class="tags">
         <span class="tag t" lang="ms">Operasi Runcit</span><span class="tag t" lang="en">Retail Operations</span>
         <span class="tag t" lang="ms">Jualan, Stok &amp; Servis</span><span class="tag t" lang="en">Sales, Stock &amp; Service</span>
-        <span class="tag t" lang="ms">Laman Web PKS</span><span class="tag t" lang="en">SME Websites</span>
-        <span class="tag t" lang="ms">Sistem Dalaman</span><span class="tag t" lang="en">Internal Systems</span>
-        <span class="tag t" lang="ms">Produk Digital</span><span class="tag t" lang="en">Digital Products</span>
+        <span class="tag t" lang="ms">Pendigitalan PKS</span><span class="tag t" lang="en">SME Digitalisation</span>
+        <span class="tag t" lang="ms">Transformasi Digital</span><span class="tag t" lang="en">Digital Transformation</span>
+        <span class="tag t" lang="ms">Pembangunan Perniagaan</span><span class="tag t" lang="en">Business Development</span>
         <span class="tag t" lang="ms">Automasi</span><span class="tag t" lang="en">Automation</span>
         <span class="tag t" lang="ms">Komuniti &amp; Jaringan</span><span class="tag t" lang="en">Community &amp; Networking</span>
       </div>
@@ -243,6 +250,11 @@
 
 <script>
   document.getElementById('yr').textContent = new Date().getFullYear();
+  (function () { // age from birth date 7 Aug 2001
+    var n = new Date(), a = n.getFullYear() - 2001;
+    if (n.getMonth() < 7 || (n.getMonth() === 7 && n.getDate() < 7)) a--;
+    document.querySelectorAll('.age').forEach(function (e) { e.textContent = a; });
+  })();
   (function () {
     var btns = document.querySelectorAll('.lang-switch button');
     function setLang(l) {
