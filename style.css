@@ -287,3 +287,32 @@ a.tag:hover { background: #c7dcf5; text-decoration: none; }
   .btn { align-items: flex-start; }
 }
 @media print { .featured .project a.go { font-size: 10px; } }
+
+/* ---------- mobile polish ---------- */
+.nav .ni { white-space: nowrap; }
+@media (max-width: 640px) {
+  .site-header .inner { padding: 10px 14px 8px; }
+  .nav { font-size: 14px; }
+  .nav .sep { margin: 0 3px; }
+  .nav a { display: inline-block; padding: 4px 0; }
+  .tagline { font-size: 12px; }
+  /* At a Glance: stack label above value */
+  table.glance, table.glance tbody, table.glance tr, table.glance th, table.glance td { display: block; width: 100%; }
+  table.glance tr { margin-bottom: 6px; }
+  table.glance th { padding: 6px 10px 2px; }
+  table.glance td { padding: 2px 10px 8px; background: var(--cell-head); }
+  table.glance th, table.glance td { background: var(--cell); }
+  table.glance th { background: var(--cell-head); }
+  /* contact: two columns, shorter */
+  .btn-grid { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .btn { font-size: 15px; padding: 12px 10px; gap: 8px; }
+  .btn .ic { font-size: 20px; width: 22px; }
+  /* bigger tap targets for inline links */
+  .project a.go, .featured .project a.go { display: inline-block; padding: 8px 0 2px; }
+  .lines a, .media a, .view-my a { display: inline-block; padding: 6px 0; }
+  .grade b { font-size: 20px; }
+}
+@media (max-width: 360px) {
+  .btn { font-size: 14px; padding: 12px 8px; }
+  h1.name { font-size: 28px; }
+}
