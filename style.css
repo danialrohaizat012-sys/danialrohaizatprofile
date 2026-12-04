@@ -236,3 +236,5 @@ body.lang-ms .t[lang="en"], body.lang-en .t[lang="ms"] { display: none; }
 .featured.two { grid-template-columns: 1fr 1fr; }
 @media (max-width: 640px) { .featured.two { grid-template-columns: 1fr; } }
 a.tag:hover { background: #c7dcf5; text-decoration: none; }
+.project img.shot { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border: 1px solid #7a9cc9; margin: 0 0 10px; }
+.featured.two { align-items: start; }
