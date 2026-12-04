@@ -1,0 +1,175 @@
+/* Danial Rohaizat — retro CV theme */
+:root {
+  --navy: #0b3a9e;
+  --navy-dark: #072a74;
+  --bar: #6b9bd1;
+  --cell-head: #b7d0ee;
+  --cell: #dce9f9;
+  --line: #4f7fc0;
+  --text: #111;
+  --link: #1b3fae;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: #e9eef6;
+  color: var(--text);
+  font-family: Verdana, Tahoma, "DejaVu Sans", sans-serif;
+  font-size: 16px;
+  line-height: 1.45;
+}
+
+a { color: var(--link); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* ---------- Header ---------- */
+.site-header {
+  background: var(--navy);
+  color: #fff;
+  border-bottom: 4px solid #4f7fd8;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.site-header .inner { max-width: 960px; margin: 0 auto; padding: 14px 20px 10px; }
+.brand { display: flex; align-items: center; gap: 14px; color: #fff; }
+.brand:hover { text-decoration: none; }
+.brand-icon {
+  width: 46px; height: 34px;
+  background: #ffd84a;
+  border: 2px solid #1d1d1d;
+  border-radius: 4px;
+  font: 6px/1.15 "Courier New", monospace;
+  color: #1d1d1d;
+  padding: 7px 3px 2px;
+  position: relative;
+  box-shadow: inset 0 0 0 1px #3fb96b;
+  overflow: hidden;
+}
+.brand-icon::before {
+  content: "\25CF\25CF\25CF";
+  position: absolute; top: 0; left: 3px;
+  font-size: 5px; letter-spacing: 1px;
+}
+.brand-name {
+  font-family: "Courier New", Consolas, monospace;
+  font-size: 30px;
+  letter-spacing: 1px;
+}
+.nav { margin-top: 8px; font-weight: bold; font-size: 17px; }
+.nav a { color: #fff; }
+.nav .sep { margin: 0 8px; opacity: .8; }
+
+/* ---------- Page ---------- */
+.page {
+  max-width: 960px;
+  margin: 0 auto;
+  background: #fff;
+  border-left: 2px solid #b9cbe6;
+  border-right: 2px solid #b9cbe6;
+  padding: 24px 28px 40px;
+  min-height: 100vh;
+}
+
+h1.name { font-size: 40px; margin: 6px 0 18px; letter-spacing: .5px; }
+
+.profile { display: flex; gap: 32px; align-items: flex-start; flex-wrap: wrap; }
+.profile img {
+  width: 300px; max-width: 100%;
+  aspect-ratio: 1 / 1; object-fit: cover;
+  border: 1px solid #999;
+}
+.profile .facts { font-size: 19px; }
+.profile .facts p { margin: 0 0 14px; }
+
+.view-my { font-size: 19px; margin: 22px 0 26px; }
+
+/* ---------- Boxes ---------- */
+.box {
+  border: 2px solid var(--line);
+  margin: 0 0 30px;
+  scroll-margin-top: 120px;
+}
+.box > h2 {
+  margin: 0;
+  background: var(--bar);
+  color: #fff;
+  font-size: 19px;
+  padding: 8px 14px;
+  display: flex; align-items: center; gap: 10px;
+}
+.box > .body { padding: 18px 22px; }
+
+table.glance { width: 100%; border-collapse: separate; border-spacing: 3px; }
+table.glance th, table.glance td { padding: 10px 14px; text-align: left; vertical-align: top; }
+table.glance th { background: var(--cell-head); color: var(--navy-dark); width: 28%; white-space: nowrap; }
+table.glance td { background: var(--cell); }
+
+/* contact buttons */
+.btn-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.btn {
+  display: flex; align-items: center; gap: 12px;
+  background: var(--cell);
+  border: 2px solid #a9c3e6;
+  padding: 12px 16px;
+  font-weight: bold; font-size: 18px;
+  color: var(--navy-dark);
+}
+.btn:hover { background: #c7dcf5; text-decoration: none; }
+.btn .ic { font-size: 24px; width: 30px; text-align: center; }
+
+/* skills */
+.tags { display: flex; flex-wrap: wrap; gap: 10px; }
+.tag {
+  background: var(--cell);
+  border: 2px solid #a9c3e6;
+  color: var(--navy-dark);
+  font-weight: bold;
+  padding: 4px 14px;
+}
+
+/* experience */
+.job { border-bottom: 1px dashed #a9c3e6; padding: 0 0 16px; margin: 0 0 16px; }
+.job:last-child { border-bottom: 0; margin-bottom: 0; padding-bottom: 0; }
+.job h3 { margin: 0 0 2px; font-size: 18px; color: var(--navy-dark); }
+.job .meta { font-size: 14px; color: #555; margin-bottom: 8px; }
+.job ul { margin: 6px 0 0 20px; padding: 0; }
+
+/* projects */
+.projects { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; }
+.project { background: var(--cell); border: 2px solid #a9c3e6; padding: 12px 14px; }
+.project h3 { margin: 0 0 4px; font-size: 16px; color: var(--navy-dark); }
+.project p { margin: 0 0 8px; font-size: 14px; }
+.project .stack { font-size: 12px; color: #444; font-family: "Courier New", monospace; }
+
+.site-footer { text-align: center; font-size: 13px; color: #555; padding: 20px 0 0; }
+.site-footer code { font-family: "Courier New", monospace; }
+
+/* ---------- Mobile ---------- */
+@media (max-width: 640px) {
+  .page { padding: 18px 16px 30px; border: 0; }
+  .brand-name { font-size: 24px; }
+  .nav { font-size: 15px; }
+  .nav .sep { margin: 0 4px; }
+  h1.name { font-size: 32px; }
+  .profile { gap: 18px; flex-wrap: nowrap; }
+  .profile img { width: 45%; }
+  .profile .facts { font-size: 16px; }
+  .btn-grid { grid-template-columns: 1fr; }
+  table.glance th { white-space: normal; width: 38%; }
+  .box > .body { padding: 12px; }
+}
+
+/* ---------- Print (save as PDF CV) ---------- */
+@media print {
+  body { background: #fff; font-size: 12px; }
+  .site-header { position: static; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .nav, .view-my, .no-print { display: none; }
+  .page { border: 0; padding: 10px 0; min-height: 0; }
+  .box { break-inside: avoid; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .profile img { width: 200px; }
+}
