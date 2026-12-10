@@ -323,3 +323,6 @@ a.tag:hover { background: #c7dcf5; text-decoration: none; }
 .cbar span { display: block; height: 100%; background: linear-gradient(90deg, #ffd84a, #f0a500); }
 @media print { .ccount { font-size: 10px; padding: 0 5px; border-width: 1px; } .cbar { height: 6px; margin-bottom: 6px; -webkit-print-color-adjust: exact; print-color-adjust: exact; } }
 .project p.join { font-weight: bold; color: var(--navy-dark); margin: 6px 0 0; }
+.status.meney { background: #e3e8ff; border-color: #4a5bd1; color: #1f2a8a; }
+.status.community { background: #e2f5e9; border-color: #2e8b57; color: #1b5e3a; }
+.project h3 .status { margin-left: 2px; }
