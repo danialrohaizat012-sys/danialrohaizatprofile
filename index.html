@@ -3,17 +3,18 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Danial Rohaizat — Founder of Meney Gaming &amp; BinaLab</title>
-  <meta name="description" content="Danial Rohaizat — entrepreneur from Kelantan, founder of Meney Gaming &amp; BinaLab, helping SMEs go digital. Entrepreneurship undergraduate at UMK.">
-  <meta property="og:title" content="Danial Rohaizat — Founder of Meney Gaming &amp; BinaLab">
-  <meta property="og:description" content="Entrepreneur from Kelantan helping SMEs go digital · Entrepreneurship undergraduate at UMK">
+  <title>Danial Rohaizat | Generalist • Connector • Explorer</title>
+  <meta name="description" content="Get to know Danial Rohaizat from Kota Bharu through his businesses, projects, communities and milestones.">
+  <meta property="og:title" content="Danial Rohaizat | Generalist • Connector • Explorer">
+  <meta property="og:description" content="Get to know Danial Rohaizat from Kota Bharu through his businesses, projects, communities and milestones.">
   <meta property="og:type" content="profile">
   <meta property="og:url" content="https://danialrohaizatprofile.vercel.app/">
   <meta property="og:image" content="https://danialrohaizatprofile.vercel.app/assets/danial-square.jpg">
   <meta property="og:image:width" content="600">
   <meta property="og:image:height" content="600">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Danial Rohaizat — Founder of Meney Gaming &amp; BinaLab">
+  <meta name="twitter:title" content="Danial Rohaizat | Generalist • Connector • Explorer">
+  <meta name="twitter:description" content="Get to know Danial Rohaizat from Kota Bharu through his businesses, projects, communities and milestones.">
   <meta name="twitter:image" content="https://danialrohaizatprofile.vercel.app/assets/danial-square.jpg">
   <link rel="icon" href="assets/danial-square.jpg">
   <link rel="stylesheet" href="style.css">
@@ -37,6 +38,15 @@
       #community .project:has(.shot) { padding-right: 64px; }
       #community .project .shot { width: 46px; height: auto; top: 6px; right: 7px; }
     }
+    .highlight-intro { margin: 0 0 12px; }
+    .profile-highlight-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+    .profile-highlight { min-width: 0; display: flex; flex-direction: column; padding: 12px 14px; border: 2px solid #a9c3e6; background: #eaf2fd; }
+    .profile-highlight h3 { margin: 0 0 6px; color: var(--navy-dark); font-size: 17px; line-height: 1.25; }
+    .profile-highlight p { margin: 0 0 9px; font-size: 14px; }
+    .profile-highlight .highlight-label { color: var(--navy); font: bold 11px "Courier New", monospace; letter-spacing: .045em; }
+    .profile-highlight a { margin-top: auto; align-self: flex-start; font-weight: bold; font-size: 14px; text-decoration: underline; text-underline-offset: .15em; }
+    #merayap, #community, #achievements { scroll-margin-top: 115px; }
+    @media (max-width: 680px) { .profile-highlight-grid { grid-template-columns: 1fr; gap: 10px; } .profile-highlight a { padding: 6px 0; } }
   </style>
 </head>
 <body class="lang-en">
@@ -72,11 +82,36 @@
     </div>
   </section>
 
-  <p class="view-my">
-    <span class="t" lang="ms">Lihat:</span><span class="t" lang="en">View my:</span>
-    <a href="#experience">Venture</a> |
-    <a href="#projects"><span class="t" lang="ms">Projek</span><span class="t" lang="en">Projects</span></a>
-  </p>
+  <section class="box no-print" id="profile-highlights" aria-labelledby="highlights-title">
+    <h2 id="highlights-title"><span class="t" lang="ms">Tiga highlight</span><span class="t" lang="en">Three highlights</span></h2>
+    <div class="body">
+      <p class="highlight-intro t" lang="ms">Cerita ringkas di sebalik projek, komuniti dan pencapaian aku.</p>
+      <p class="highlight-intro t" lang="en">A few stories behind what I build, the people I bring together and what I’ve achieved.</p>
+      <div class="profile-highlight-grid">
+        <div class="profile-highlight">
+          <p class="highlight-label"><span class="t" lang="ms">01 PROJEK</span><span class="t" lang="en">01 PROJECT</span></p>
+          <h3><span class="t" lang="ms">Bina Merayap</span><span class="t" lang="en">Building Merayap</span></h3>
+          <p class="t" lang="ms">Game pelayar yang bermula di Kota Bharu.</p>
+          <p class="t" lang="en">A browser game that starts in Kota Bharu.</p>
+          <a href="#merayap"><span class="t" lang="ms">Tengok Merayap</span><span class="t" lang="en">Explore Merayap</span> →</a>
+        </div>
+        <div class="profile-highlight">
+          <p class="highlight-label"><span class="t" lang="ms">02 KOMUNITI</span><span class="t" lang="en">02 COMMUNITY</span></p>
+          <h3><span class="t" lang="ms">Hubungkan orang</span><span class="t" lang="en">Bringing people together</span></h3>
+          <p class="t" lang="ms">Belia Connect untuk anak muda. Kroni Meney untuk kaki game.</p>
+          <p class="t" lang="en">Belia Connect for young people. Kroni Meney for gamers.</p>
+          <a href="#community"><span class="t" lang="ms">Kenali komuniti</span><span class="t" lang="en">Meet the communities</span> →</a>
+        </div>
+        <div class="profile-highlight">
+          <p class="highlight-label"><span class="t" lang="ms">03 PENCAPAIAN</span><span class="t" lang="en">03 ACHIEVEMENT</span></p>
+          <h3><span class="t" lang="ms">Tokoh Akademik UMK</span><span class="t" lang="en">UMK Academic Award</span></h3>
+          <p class="t" lang="ms">Anugerah Tokoh Kecemerlangan Akademik Tahun 2.</p>
+          <p class="t" lang="en">Year 2 Academic Excellence Award.</p>
+          <a href="#achievements"><span class="t" lang="ms">Lihat pencapaian</span><span class="t" lang="en">See achievements</span> →</a>
+        </div>
+      </div>
+    </div>
+  </section>
 
   <!-- About -->
   <section class="box">
@@ -139,11 +174,11 @@
     <h2>⭐ <span class="t" lang="ms">Projek Aktif</span><span class="t" lang="en">Active Projects</span></h2>
     <div class="body">
       <div class="featured profile-projects">
-        <div class="project">
-          <a href="https://merayap.my" target="_blank" rel="noopener"><img class="shot" src="assets/merayap-kb.jpg" alt="Merayap KB gameplay screenshot" loading="lazy" width="800" height="450"></a>
-          <h3>🗺️ Merayap KB <span class="status game">🕹️ GAME</span> <span class="status">BinaLab</span> <span class="status meney">Meney</span></h3>
-          <p class="t" lang="ms">Game pelayar 3D yang diinspirasikan oleh Kota Bharu. Dalam pembangunan.</p>
-          <p class="t" lang="en">A 3D browser game inspired by Kota Bharu. In development.</p>
+        <div class="project" id="merayap">
+          <a href="https://merayap.my" target="_blank" rel="noopener"><img class="shot" src="assets/merayap-kb.jpg" alt="Merayap gameplay in Kota Bharu" loading="lazy" width="800" height="450"></a>
+          <h3>🗺️ Merayap <span class="status game">🕹️ GAME</span> <span class="status">BinaLab</span> <span class="status meney">Meney</span></h3>
+          <p class="t" lang="ms">Game pelayar 3D yang bermula di Kota Bharu, dengan rancangan untuk meneroka lebih banyak tempat di Malaysia.</p>
+          <p class="t" lang="en">A 3D browser game that starts in Kota Bharu, with plans to explore more of Malaysia.</p>
           <a class="go" href="https://merayap.my" target="_blank" rel="noopener">merayap.my →</a>
         </div>
         <div class="project">
@@ -188,7 +223,7 @@
   </section>
 
   <!-- Education & achievements -->
-  <section class="box">
+  <section class="box" id="achievements">
     <h2>🎓 <span class="t" lang="ms">Pendidikan &amp; Pencapaian</span><span class="t" lang="en">Education &amp; Achievements</span></h2>
     <div class="body">
       <div class="grades">
