@@ -17,6 +17,27 @@
   <meta name="twitter:image" content="https://danialrohaizatprofile.vercel.app/assets/danial-square.jpg">
   <link rel="icon" href="assets/danial-square.jpg">
   <link rel="stylesheet" href="style.css">
+  <style>
+    #projects .profile-projects, #community .profile-community { align-items: stretch; }
+    #projects .project, #community .project { min-width: 0; }
+    #community .project { display: flex; flex-direction: column; align-items: flex-start; }
+    #community .project > a:has(.shot) { float: right; }
+    #community .project { position: relative; }
+    #community .project:has(.shot) { padding-right: 104px; }
+    #community .project .shot { position: absolute; top: 12px; right: 14px; width: 76px; height: auto; margin: 0; }
+    #community .project a.go { margin-top: auto; overflow-wrap: anywhere; }
+    @media screen and (min-width: 641px) and (max-width: 760px) {
+      #projects .profile-projects { grid-template-columns: repeat(2,minmax(0,1fr)); }
+    }
+    @media screen and (max-width: 370px) {
+      #community .project:has(.shot) { padding-right: 80px; }
+      #community .project .shot { width: 56px; right: 12px; }
+    }
+    @media print {
+      #community .project:has(.shot) { padding-right: 64px; }
+      #community .project .shot { width: 46px; height: auto; top: 6px; right: 7px; }
+    }
+  </style>
 </head>
 <body class="lang-en">
 
@@ -85,24 +106,9 @@
         </tr>
         <tr>
           <th><span class="t" lang="ms">Minat:</span><span class="t" lang="en">Interests:</span></th>
-          <td>🏎️ Go-Kart · 📚 <span class="t" lang="ms">Membaca Buku</span><span class="t" lang="en">Reading Books</span> · 💥 <span class="t" lang="ms">Komik</span><span class="t" lang="en">Comics</span></td>
+          <td>🏎️ Go-Kart · 💥 <span class="t" lang="ms">Komik</span><span class="t" lang="en">Comics</span> · 🏉 <span class="t" lang="ms">Ragbi</span><span class="t" lang="en">Rugby</span> · 🥋 <span class="t" lang="ms">Seni Bela Diri</span><span class="t" lang="en">Martial Arts</span></td>
         </tr>
       </table>
-    </div>
-  </section>
-
-  <!-- Contact / Links -->
-  <section class="box" id="contact">
-    <h2>💌 <span class="t" lang="ms">Hubungi Saya &amp; Ikuti Media Sosial Saya</span><span class="t" lang="en">Contact Me &amp; Follow My Social Media</span></h2>
-    <div class="body">
-      <div class="btn-grid">
-        <a class="btn" href="https://wa.me/60199400004?text=Hi%20Danial" target="_blank" rel="noopener"><span class="ic">💬</span> WhatsApp<span class="print-only pv">: 019-940 0004</span></a>
-        <a class="btn" href="mailto:danialrohaizat012@gmail.com"><span class="ic">✉️</span> Email<span class="print-only pv">: danialrohaizat012@gmail.com</span></a>
-        <a class="btn" href="https://www.facebook.com/danial.rohaizat.9/" target="_blank" rel="noopener"><span class="ic">📘</span> Facebook<span class="print-only pv">: fb.com/danial.rohaizat.9</span></a>
-        <a class="btn" href="https://www.tiktok.com/@danial_roi" target="_blank" rel="noopener"><span class="ic">🎵</span> TikTok<span class="print-only pv">: @danial_roi</span></a>
-        <a class="btn" href="https://www.instagram.com/danialroi/" target="_blank" rel="noopener"><span class="ic">📸</span> Instagram<span class="print-only pv">: @danialroi</span></a>
-        <a class="btn" href="https://www.threads.com/@danialroi" target="_blank" rel="noopener"><span class="ic">🧵</span> Threads<span class="print-only pv">: @danialroi</span></a>
-      </div>
     </div>
   </section>
 
@@ -128,25 +134,17 @@
   </section>
 
 
-  <!-- Active projects & community -->
+  <!-- Active projects -->
   <section class="box" id="projects">
-    <h2>⭐ <span class="t" lang="ms">Projek Aktif &amp; Komuniti</span><span class="t" lang="en">Active Projects &amp; Community</span></h2>
+    <h2>⭐ <span class="t" lang="ms">Projek Aktif</span><span class="t" lang="en">Active Projects</span></h2>
     <div class="body">
-      <div class="featured two">
+      <div class="featured profile-projects">
         <div class="project">
           <a href="https://merayap.my" target="_blank" rel="noopener"><img class="shot" src="assets/merayap-kb.jpg" alt="Merayap KB gameplay screenshot" loading="lazy" width="800" height="450"></a>
           <h3>🗺️ Merayap KB <span class="status game">🕹️ GAME</span> <span class="status">BinaLab</span> <span class="status meney">Meney</span></h3>
           <p class="t" lang="ms">Game pelayar 3D yang diinspirasikan oleh Kota Bharu. Dalam pembangunan.</p>
           <p class="t" lang="en">A 3D browser game inspired by Kota Bharu. In development.</p>
           <a class="go" href="https://merayap.my" target="_blank" rel="noopener">merayap.my →</a>
-        </div>
-        <div class="project">
-          <a href="https://wa.me/60199400004?text=Hi%20Danial%2C%20saya%20nak%20join%20Belia%20Connect" target="_blank" rel="noopener"><img class="shot" src="assets/belia-connect.jpg" alt="Belia Connect logo" loading="lazy" width="800" height="450"></a>
-          <h3>🤝 Belia Connect <span class="status community">🤝 <span class="t" lang="ms">KOMUNITI</span><span class="t" lang="en">COMMUNITY</span></span></h3>
-          <p class="t" lang="ms">Komuniti belia untuk jaringan, pembangunan diri dan khidmat masyarakat.</p>
-          <p class="t" lang="en">Youth community for networking, self-development and service.</p>
-          <p class="join"><span class="t" lang="ms">Nak sertai Belia Connect? WhatsApp saya:</span><span class="t" lang="en">Want to join Belia Connect? WhatsApp me:</span></p>
-          <a class="go" href="https://wa.me/60199400004?text=Hi%20Danial%2C%20saya%20nak%20join%20Belia%20Connect" target="_blank" rel="noopener">💬 019-940 0004 →</a>
         </div>
         <div class="project">
           <a href="https://binamenu.binalab.my" target="_blank" rel="noopener"><img class="shot" src="assets/bina-menu.jpg" alt="Bina Menu website" loading="lazy" width="800" height="450"></a>
@@ -161,6 +159,23 @@
           <p class="t" lang="ms">Kad NFC. Tap kad, terus buka WhatsApp pemilik dengan mesej salam siap ditaip.</p>
           <p class="t" lang="en">NFC business card. One tap opens the owner's WhatsApp with a greeting ready to send.</p>
           <a class="go" href="https://connectcard.binalab.my" target="_blank" rel="noopener">connectcard.binalab.my →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Communities -->
+  <section class="box" id="community">
+    <h2>🤝 <span class="t" lang="ms">Komuniti</span><span class="t" lang="en">Community</span></h2>
+    <div class="body">
+      <div class="featured two profile-community">
+        <div class="project">
+          <a href="https://wa.me/60199400004?text=Hi%20Danial%2C%20saya%20nak%20join%20Belia%20Connect" target="_blank" rel="noopener"><img class="shot" src="assets/belia-connect.jpg" alt="Belia Connect logo" loading="lazy" width="800" height="450"></a>
+          <h3>🤝 Belia Connect <span class="status community">🤝 <span class="t" lang="ms">KOMUNITI</span><span class="t" lang="en">COMMUNITY</span></span></h3>
+          <p class="t" lang="ms">Komuniti belia untuk jaringan, pembangunan diri dan khidmat masyarakat.</p>
+          <p class="t" lang="en">Youth community for networking, self-development and service.</p>
+          <p class="join"><span class="t" lang="ms">Nak sertai Belia Connect? WhatsApp saya:</span><span class="t" lang="en">Want to join Belia Connect? WhatsApp me:</span></p>
+          <a class="go" href="https://wa.me/60199400004?text=Hi%20Danial%2C%20saya%20nak%20join%20Belia%20Connect" target="_blank" rel="noopener">💬 019-940 0004 →</a>
         </div>
         <div class="project">
           <h3>🎮 Kroni Meney <span class="status community"><span class="t" lang="ms">KOMUNITI</span><span class="t" lang="en">COMMUNITY</span></span> <span class="status meney">Meney</span></h3>
@@ -255,6 +270,21 @@
   <p class="no-print" style="text-align:center">
     <a href="#" onclick="window.print();return false;">🖨️ <span class="t" lang="ms">Cetak / Simpan sebagai PDF</span><span class="t" lang="en">Print / Save as PDF</span></a>
   </p>
+
+  <!-- Contact / Links -->
+  <section class="box" id="contact">
+    <h2>💌 <span class="t" lang="ms">Hubungi Saya &amp; Ikuti Media Sosial Saya</span><span class="t" lang="en">Contact Me &amp; Follow My Social Media</span></h2>
+    <div class="body">
+      <div class="btn-grid">
+        <a class="btn" href="https://wa.me/60199400004?text=Hi%20Danial" target="_blank" rel="noopener"><span class="ic">💬</span> WhatsApp<span class="print-only pv">: 019-940 0004</span></a>
+        <a class="btn" href="mailto:danialrohaizat012@gmail.com"><span class="ic">✉️</span> Email<span class="print-only pv">: danialrohaizat012@gmail.com</span></a>
+        <a class="btn" href="https://www.facebook.com/danial.rohaizat.9/" target="_blank" rel="noopener"><span class="ic">📘</span> Facebook<span class="print-only pv">: fb.com/danial.rohaizat.9</span></a>
+        <a class="btn" href="https://www.tiktok.com/@danial_roi" target="_blank" rel="noopener"><span class="ic">🎵</span> TikTok<span class="print-only pv">: @danial_roi</span></a>
+        <a class="btn" href="https://www.instagram.com/danialroi/" target="_blank" rel="noopener"><span class="ic">📸</span> Instagram<span class="print-only pv">: @danialroi</span></a>
+        <a class="btn" href="https://www.threads.com/@danialroi" target="_blank" rel="noopener"><span class="ic">🧵</span> Threads<span class="print-only pv">: @danialroi</span></a>
+      </div>
+    </div>
+  </section>
 
   <footer class="site-footer">
     © <span id="yr"></span> Danial Rohaizat · <code>{danialroi}.dev</code>
