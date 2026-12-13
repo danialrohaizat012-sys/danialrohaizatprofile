@@ -48,6 +48,22 @@
     #merayap, #community, #achievements { scroll-margin-top: 115px; }
     @media (max-width: 680px) { .profile-highlight-grid { grid-template-columns: 1fr; gap: 10px; } .profile-highlight a { padding: 6px 0; } }
   </style>
+  <style>
+    #contact .btn-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 10px; }
+    #socials .btn-grid { grid-template-columns: repeat(4,minmax(0,1fr)); gap: 10px; }
+    #contact .btn, #socials .btn { min-width: 0; font-size: 1rem; padding: 10px 12px; gap: 8px; overflow-wrap: anywhere; }
+    #contact .ic, #socials .ic { flex: none; width: 22px; font-size: 20px; }
+    #socials .social-coming { grid-column: 1 / -1; justify-content: space-between; background: #f2f6fc; border-style: dashed; cursor: default; }
+    #socials .social-coming .channel-name { display: inline-flex; align-items: center; gap: 8px; }
+    #socials .social-coming small { color: #49617d; font-weight: 500; text-align: end; }
+    @media screen and (max-width: 840px) { #socials .btn-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+    @media screen and (max-width: 360px) { #contact .btn, #socials .btn { font-size: .9rem; padding-inline: 8px; } }
+    @media print {
+      #contact .btn-grid, #socials .btn-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 5px; }
+      #contact .btn, #socials .btn { font-size: 10px; padding: 4px 7px; gap: 4px; flex-wrap: wrap; }
+      #contact .ic, #socials .ic { width: 14px; font-size: 13px; }
+    }
+  </style>
 </head>
 <body class="lang-en">
 
@@ -302,18 +318,29 @@
     </div>
   </section>
 
-  <!-- Contact / Links -->
-  <section class="box" id="contact">
-    <h2>💌 <span class="t" lang="ms">Hubungi Saya &amp; Ikuti Media Sosial Saya</span><span class="t" lang="en">Contact Me &amp; Follow My Social Media</span></h2>
+  <!-- Contact and social channels -->
+  <section class="box" id="contact" aria-labelledby="contact-heading">
+    <h2 id="contact-heading">💌 <span class="t" lang="ms">Hubungi Saya</span><span class="t" lang="en">Contact Me</span></h2>
     <div class="body">
       <div class="btn-grid">
         <a class="btn" href="https://wa.me/60199400004?text=Hi%20Danial" target="_blank" rel="noopener"><span class="ic">💬</span> WhatsApp<span class="print-only pv">: 019-940 0004</span></a>
         <a class="btn" href="mailto:danialrohaizat012@gmail.com"><span class="ic">✉️</span> Email<span class="print-only pv">: danialrohaizat012@gmail.com</span></a>
-        <a class="btn" href="https://www.facebook.com/danial.rohaizat.9/" target="_blank" rel="noopener"><span class="ic">📘</span> Facebook<span class="print-only pv">: fb.com/danial.rohaizat.9</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="box" id="socials" aria-labelledby="socials-heading">
+    <h2 id="socials-heading">📱 <span class="t" lang="ms">Ikuti Saya di Media Sosial</span><span class="t" lang="en">Follow Me on Social Media</span></h2>
+    <div class="body">
+      <div class="btn-grid">
+        <a class="btn" href="https://www.threads.com/@danialroi" target="_blank" rel="noopener"><span class="ic">🧵</span> Threads<span class="print-only pv">: @danialroi</span></a>
         <a class="btn" href="https://www.tiktok.com/@danial_roi" target="_blank" rel="noopener"><span class="ic">🎵</span> TikTok<span class="print-only pv">: @danial_roi</span></a>
         <a class="btn" href="https://www.instagram.com/danialroi/" target="_blank" rel="noopener"><span class="ic">📸</span> Instagram<span class="print-only pv">: @danialroi</span></a>
-        <a class="btn" href="https://www.threads.com/@danialroi" target="_blank" rel="noopener"><span class="ic">🧵</span> Threads<span class="print-only pv">: @danialroi</span></a>
-        <span class="btn" style="cursor:default;background:#f2f6fc;border-style:dashed"><svg class="ic" width="24" height="18" viewBox="0 0 24 18" aria-hidden="true" focusable="false"><rect width="24" height="18" rx="4" fill="#d92329"/><path d="m10 5 6 4-6 4z" fill="#fff"/></svg> YouTube</span>
+        <a class="btn" href="https://www.facebook.com/danial.rohaizat.9/" target="_blank" rel="noopener"><span class="ic">📘</span> Facebook<span class="print-only pv">: fb.com/danial.rohaizat.9</span></a>
+        <div class="btn social-coming">
+          <span class="channel-name"><svg class="ic" width="22" height="16" viewBox="0 0 24 18" aria-hidden="true" focusable="false"><rect width="24" height="18" rx="4" fill="#d92329"/><path d="m10 5 6 4-6 4z" fill="#fff"/></svg> YouTube</span>
+          <small><span class="t" lang="ms">Pautan menyusul</span><span class="t" lang="en">Link coming later</span></small>
+        </div>
       </div>
     </div>
   </section>
